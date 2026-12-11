@@ -242,7 +242,7 @@ Official test flood IoU 0.525 (equal to full fine-tuning of all 101 M weights). 
             gr.Markdown(legend)
 
         gr.Markdown("""### About
-MS AI deep learning course project, NED University of Engineering & Technology (Muhammad Shahwar Uddin, supervised by Dr. Sharaf Hussain).
+Built by Muhammad Shahwar Uddin.
 Data: GEOID-Flood v1.1 (Fondazione LINKS, CC BY 4.0), built from Copernicus Emergency Management Service activations. Model: TerraMind v1 base (IBM and ESA) through TerraTorch, LoRA via Hugging Face PEFT.
 Results on the official GEOID-Flood test split (2,417 tiles): frozen encoder 0.433, LoRA r16 0.493, **LoRA r32 0.525**, full fine-tune 0.525 flood IoU. On Pakistan's 15 official test tiles: LoRA r32 0.786.
 The sample tiles are the official test tiles of activation EMSR838 (Punjab, August 2025) and were never used for training.""")
